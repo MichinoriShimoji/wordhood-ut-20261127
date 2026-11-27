@@ -1,0 +1,78 @@
+{
+  "schema": 2,
+  "purpose": "New descriptive POS distributions from unchanged saved LORO scores; not a new probability fit or replication of paper juncture medians. Revision 2: author-directed aggregation aliases DAT→CP, TOP→ISP and Japanese POS labels; no edits to fixed annotations.",
+  "release": "irabu-clean-20260908-v1",
+  "release_manifest_sha256": "3fc20ceeba520e650579327b2ed8bace917557a5e3a19bfb0c98583495a40c4e",
+  "inputs_sha256": {
+    "v4_base.json": "07689f1ca523eee70fa45ebffa05b0725dbf77c37fd294adf3e625550232fd3a",
+    "loro_surprisal.json": "a069fc22d3a219905f2f8ff698fbc1f4716fab3148fd7ff4da3d5484ca3968fd"
+  },
+  "groups": {
+    "root_side": [
+      "N",
+      "V",
+      "ADJ",
+      "PN",
+      "PRN",
+      "AUX",
+      "FN",
+      "ADV",
+      "ADN",
+      "NUM",
+      "CLF"
+    ],
+    "affix": [
+      "VAFX",
+      "NAFX",
+      "AAFX",
+      "XAFX"
+    ],
+    "clitic": [
+      "CP",
+      "CJP",
+      "ISP",
+      "SFP",
+      "LP",
+      "MP"
+    ]
+  },
+  "labels_ja": {
+    "N": "名詞",
+    "V": "動詞",
+    "ADJ": "形容詞",
+    "PN": "固有名詞",
+    "PRN": "代名詞",
+    "AUX": "補助動詞",
+    "FN": "形式名詞",
+    "ADV": "副詞",
+    "ADN": "連体詞",
+    "NUM": "数詞",
+    "CLF": "助数詞",
+    "VAFX": "動詞接辞",
+    "NAFX": "名詞接辞",
+    "AAFX": "形容詞接辞",
+    "XAFX": "その他の接辞",
+    "CP": "格助詞",
+    "CJP": "接続助詞",
+    "ISP": "情報構造助詞",
+    "SFP": "終助詞",
+    "LP": "副助詞",
+    "MP": "モーダル助詞"
+  },
+  "primary_scope": "All saved morph scores, including sequence-initial scores, unknown forms and utterance crossings. No juncture-type mask.",
+  "aggregation": "Pooled morph tokens; each occurrence once, not equal-weighted recording averages.",
+  "plot": "All POS in the three declared groups; no outcome-based selection. Dot = median, box = 25–75th percentiles, whisker = 5–95th percentiles; not confidence intervals.",
+  "quantile_method": "numpy.quantile(method=\"linear\")",
+  "unassigned": "All unlisted POS retained as other in complete tables, not silently remapped.",
+  "root_scope": "Broad stem-side POS agreed by author (includes PRN, AUX, FN, ADV, ADN, NUM, CLF). This does not assert that every occurrence begins an ExtWord.",
+  "classification_sources": [
+    "2026-09-16_clitic_only/policy.json",
+    "2026-09-07_unigram_root_check/analyze.py",
+    "mmja_discourse/2026-03-27_tohoku/mmja_non_boundary_35examples.html"
+  ],
+  "rare_tags": "Author-directed aggregation aliases DAT→CP and TOP→ISP (one occurrence each). Original POS preserved as source_pos. PST and COMJ are not remapped.",
+  "pos_aliases": {
+    "DAT": "CP",
+    "TOP": "ISP"
+  }
+}

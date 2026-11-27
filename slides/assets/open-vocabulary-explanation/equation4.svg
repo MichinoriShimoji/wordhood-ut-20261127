@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1664 560" role="img" aria-labelledby="unk-title unk-desc" style="font-family:'Noto Sans JP',sans-serif">
+<title id="unk-title">式4：UNK確率を文字列に配分して形態素のサプライザルを求める</title>
+<desc id="unk-desc">以下は仮の数値。形態素モデルで次がUNKとなる確率0.10に、文字モデルが与える未知文字列内の取り分0.008割る0.40イコール0.02を掛け、対象形態素の確率0.002を得る。その負の底2対数は約8.97ビット。既知形式は形態素モデルの確率をそのまま使う。</desc>
+<text x="0" y="40" fill="#c2562b" font-size="32" font-weight="700" text-anchor="start">① 文脈から、次が UNK である確率</text>
+<text x="0" y="85" fill="#5c6370" font-size="27" font-weight="400" text-anchor="start">形態素モデル：h は直前の2形態素</text>
+<text x="0" y="162" fill="#5c6370" font-size="27" font-weight="400" text-anchor="start">既知形式 V への配分</text>
+<text x="615" y="162" fill="#c2562b" font-size="27" font-weight="700" text-anchor="end">UNK</text>
+<rect x="0" y="186" width="558" height="52" fill="#d6d1c6"/>
+<rect x="558" y="186" width="62" height="52" fill="#c2562b"/>
+<text x="278" y="221" fill="#1b2432" font-size="27" font-weight="400" text-anchor="middle">合計 0.90</text>
+<line x1="589" y1="240" x2="589" y2="267" stroke="#c2562b" stroke-width="2" />
+<text x="589" y="307" fill="#c2562b" font-size="45" font-weight="700" text-anchor="middle">0.10</text>
+<text x="0" y="299" fill="#1b2432" font-size="32" font-weight="400" text-anchor="start">P<tspan font-size="22" baseline-shift="sub">KN</tspan>(UNK | h)</text>
+<text x="795" y="40" fill="#2b6a9c" font-size="32" font-weight="700" text-anchor="start">② UNK 内での文字列 m の取り分</text>
+<text x="795" y="85" fill="#5c6370" font-size="27" font-weight="400" text-anchor="start">文字モデル：m ＝ jaa の場合</text>
+<text x="795" y="145" fill="#1b2432" font-size="36" font-weight="700" text-anchor="start">j  →  a  →  a  →  終端</text>
+<text x="795" y="196" fill="#1b2432" font-size="28" font-weight="400" text-anchor="start">文字列全体の確率：Q(m) ＝ 0.008</text>
+<text x="795" y="240" fill="#5c6370" font-size="27" font-weight="400" text-anchor="start">V外の文字列全体：1 − Σ<tspan font-size="18" baseline-shift="sub">v∈V</tspan> Q(v) ＝ 0.40</text>
+
+<text x="795" y="307" fill="#2b6a9c" font-size="40" font-weight="700" text-anchor="start">0.008 ÷ 0.40 ＝ 0.02</text>
+
+
+
+<text x="0" y="408" fill="#5c6370" font-size="27" font-weight="400" text-anchor="start">式(4)の下段</text>
+<text x="246" y="408" fill="#1b2432" font-size="38" font-weight="400" text-anchor="start">P(m | h) ＝</text>
+<text x="645" y="408" fill="#c2562b" font-size="34" font-weight="700" text-anchor="middle">P<tspan font-size="22" baseline-shift="sub">KN</tspan>(UNK | h)</text>
+<text x="830" y="408" fill="#1b2432" font-size="42" font-weight="400" text-anchor="middle">×</text>
+<text x="1080" y="373" fill="#2b6a9c" font-size="33" font-weight="700" text-anchor="middle">Q(m)</text>
+<line x1="900" y1="385" x2="1260" y2="385" stroke="#2b6a9c" stroke-width="2" />
+<text x="1080" y="424" fill="#2b6a9c" font-size="33" font-weight="700" text-anchor="middle">1 − Σ<tspan font-size="18" baseline-shift="sub">v∈V</tspan> Q(v)</text>
+
+<text x="1315" y="408" fill="#5c6370" font-size="28" font-weight="400" text-anchor="start">m ∉ V</text>
+<line x1="0" y1="474" x2="1664" y2="474" stroke="#c9c4b6" stroke-width="2" />
+<text x="0" y="537" fill="#1b2432" font-size="29" font-weight="700" text-anchor="start">③ 形態素の確率</text>
+<text x="280" y="537" fill="#1b2432" font-size="42" font-weight="700" text-anchor="start">0.10 × 0.02 ＝ 0.002</text>
+<text x="910" y="537" fill="#c2562b" font-size="40" font-weight="700" text-anchor="start">S ＝ −log₂(0.002) ≈ 8.97 bits</text>
+</svg>

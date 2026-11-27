@@ -1,0 +1,15 @@
+{
+  "purpose": "Display/export only; no refitting, filtering, or annotation revision",
+  "rows": 9835,
+  "sequences": 657,
+  "recordings": 9,
+  "sources": {
+    "2026-09-08_corpus_repair/runs/main/2026-08-28_v4/v4_base.json": "07689f1ca523eee70fa45ebffa05b0725dbf77c37fd294adf3e625550232fd3a",
+    "2026-09-08_corpus_repair/runs/main/2026-08-28_v4/loro_surprisal.json": "a069fc22d3a219905f2f8ff698fbc1f4716fab3148fd7ff4da3d5484ca3968fd"
+  },
+  "index_convention": "utt, sequence, token are zero-based; row is one-based display ID",
+  "context": "Within continuous model sequence, may cross utterances; context_two is surface spelling, before model UNK mapping. Sequence beginnings have fewer than two observed predecessors.",
+  "boundary_after": "Copied source annotation AFTER target; not the incoming juncture type",
+  "TSV": "UTF-8 BOM; boolean flags true/false; potentially formula-leading text prefixed by apostrophe",
+  "verification": "All 9835 score and flag positions aligned; artifact table round trip equals source matrix; Fig 6 examples matched"
+}

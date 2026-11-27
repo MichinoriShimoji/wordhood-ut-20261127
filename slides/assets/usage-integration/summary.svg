@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1664 390" role="img" aria-label="全体ではExtWordが四候補中で優位で、内部にも接辞と接語の情報的な差がある。同時に、SEQ–AUX構文を一つのスパンとしてまとめるとEが改善する。文節の一般的な優位と構文固有の統合は両立する。" style="font-family:'Noto Sans JP',sans-serif">
+<text x="0" y="32" font-size="32" fill="#1b2432" font-weight="700" text-anchor="start" >全体では、文節が相対的に優位</text>
+<text x="0" y="78" font-size="25" fill="#5c6370" font-weight="400" text-anchor="start" >内部にも affix・clitic の強弱がある</text>
+<text x="68" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >root</text>
+<text x="177" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >-affix</text>
+<text x="297" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >=clitic</text>
+<path d="M10 192 L10 205 L365 205 L365 192" fill="none" stroke="#c2562b" stroke-width="4"/>
+<line x1="118" y1="139" x2="118" y2="187" stroke="#5c6370" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="238" y1="139" x2="238" y2="187" stroke="#2b6a9c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="188" y="246" font-size="27" fill="#c2562b" font-weight="700" text-anchor="middle" >ExtWord</text>
+<text x="458" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >root</text>
+<text x="567" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >-affix</text>
+<text x="687" y="175" font-size="28" fill="#1b2432" font-weight="400" text-anchor="middle" >=clitic</text>
+<path d="M400 192 L400 205 L755 205 L755 192" fill="none" stroke="#c2562b" stroke-width="4"/>
+<line x1="508" y1="139" x2="508" y2="187" stroke="#5c6370" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="628" y1="139" x2="628" y2="187" stroke="#2b6a9c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="578" y="246" font-size="27" fill="#c2562b" font-weight="700" text-anchor="middle" >ExtWord</text>
+<text x="0" y="309" font-size="27" fill="#1b2432" font-weight="400" text-anchor="start" >接辞 2.70　＜　接語 5.05　＜　ExtW 11.42</text>
+<text x="0" y="355" font-size="23" fill="#5c6370" font-weight="400" text-anchor="start" >接合部 S の中央値（bits）。4候補間でも E が最大。</text>
+<text x="866" y="32" font-size="32" fill="#1b2432" font-weight="700" text-anchor="start" >局所的には、構文全体が有利に</text>
+<text x="866" y="78" font-size="25" fill="#5c6370" font-weight="400" text-anchor="start" >SEQ–AUX：文節境界を内側に取り込む</text>
+<text x="1032" y="139" font-size="30" fill="#1b2432" font-weight="400" text-anchor="middle" >V-SEQ</text>
+<text x="1332" y="139" font-size="30" fill="#1b2432" font-weight="400" text-anchor="middle" >AUX-…</text>
+<path d="M936 152 L936 165 L1130 165 L1130 152" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<path d="M1218 152 L1218 165 L1447 165 L1447 152" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<text x="1495" y="153" font-size="24" fill="#2b6a9c" font-weight="400" text-anchor="start" >2文節</text>
+<text x="1192" y="211" font-size="32" fill="#5c6370" font-weight="400" text-anchor="middle" >↓</text>
+<text x="1032" y="257" font-size="30" fill="#1b2432" font-weight="400" text-anchor="middle" >V-SEQ</text>
+<text x="1332" y="257" font-size="30" fill="#1b2432" font-weight="400" text-anchor="middle" >AUX-…</text>
+<path d="M936 268 L936 281 L1447 281 L1447 268" fill="none" stroke="#c2562b" stroke-width="4"/>
+<text x="1495" y="268" font-size="24" fill="#c2562b" font-weight="700" text-anchor="start" >1スパン</text>
+<text x="866" y="334" font-size="32" fill="#c2562b" font-weight="700" text-anchor="start" >併合効果：SEQ–AUX  +0.100 bits</text>
+<text x="866" y="379" font-size="24" fill="#5c6370" font-weight="400" text-anchor="start" >属格修飾では −0.474 bits。構文によって方向が異なる。</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1664 416" role="img" aria-label="主解析の構文別併合。jaa=nu cibi「家の後ろ」は二つの文節をまとめるとコーパス全体のEが0.474ビット低下する。bassi-i njaa-n「忘れてしまった」はまとめると0.100ビット上昇する。数値は各例文単独の得点ではない。" style="font-family:'Noto Sans JP',sans-serif">
+<text x="0" y="32" font-size="33" fill="#1b2432" font-weight="700" text-anchor="start" >属格修飾（179か所）</text>
+<text x="0" y="75" font-size="26" fill="#5c6370" font-weight="400" text-anchor="start" >「家の後ろ」</text>
+<text x="0" y="137" font-size="23" fill="#5c6370" font-weight="400" text-anchor="start" >元の分割</text>
+<text x="265" y="137" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">jaa=nu</text>
+<text x="565" y="137" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">cibi</text>
+<path d="M145 140 L145 153 L385 153 L385 140" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<path d="M415 140 L415 153 L715 153 L715 140" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<text x="265" y="189" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >家=GEN</text>
+<text x="565" y="189" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >後ろ</text>
+<text x="400" y="226" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >↓ 境界を外す</text>
+<text x="0" y="270" font-size="23" fill="#5c6370" font-weight="400" text-anchor="start" >併合後</text>
+<text x="265" y="270" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">jaa=nu</text>
+<text x="565" y="270" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">cibi</text>
+<path d="M145 273 L145 286 L715 286 L715 273" fill="none" stroke="#5c6370" stroke-width="4"/>
+<text x="0" y="351" font-size="42" fill="#5c6370" font-weight="700" text-anchor="start" >ΔE  −0.474 bits</text>
+<text x="425" y="351" font-size="30" fill="#5c6370" font-weight="700" text-anchor="start" >別々の文節が優位</text>
+<text x="0" y="399" font-size="27" fill="#5c6370" font-weight="400" text-anchor="start" >補正区間 [−1.028, −0.099]</text>
+<text x="866" y="32" font-size="33" fill="#1b2432" font-weight="700" text-anchor="start" >連用形＋補助動詞（74か所）</text>
+<text x="866" y="75" font-size="26" fill="#5c6370" font-weight="400" text-anchor="start" >SEQ–AUX：「忘れてしまった」</text>
+<text x="866" y="137" font-size="23" fill="#5c6370" font-weight="400" text-anchor="start" >元の分割</text>
+<text x="1131" y="137" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">bassi-i</text>
+<text x="1431" y="137" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">njaa-n</text>
+<path d="M1011 140 L1011 153 L1251 153 L1251 140" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<path d="M1281 140 L1281 153 L1581 153 L1581 140" fill="none" stroke="#2b6a9c" stroke-width="4"/>
+<text x="1131" y="189" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >忘れる-SEQ</text>
+<text x="1431" y="189" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >PRF-NPST</text>
+<text x="1266" y="226" font-size="24" fill="#5c6370" font-weight="400" text-anchor="middle" >↓ 境界を外す</text>
+<text x="866" y="270" font-size="23" fill="#5c6370" font-weight="400" text-anchor="start" >併合後</text>
+<text x="1131" y="270" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">bassi-i</text>
+<text x="1431" y="270" font-size="35" fill="#1b2432" font-weight="400" text-anchor="middle" font-style="italic">njaa-n</text>
+<path d="M1011 273 L1011 286 L1581 286 L1581 273" fill="none" stroke="#c2562b" stroke-width="4"/>
+<text x="866" y="351" font-size="42" fill="#c2562b" font-weight="700" text-anchor="start" >ΔE  +0.100 bits</text>
+<text x="1291" y="351" font-size="30" fill="#c2562b" font-weight="700" text-anchor="start" >構文全体が優位</text>
+<text x="866" y="399" font-size="27" fill="#5c6370" font-weight="400" text-anchor="start" >補正区間 [+0.008, +0.246]</text>
+</svg>

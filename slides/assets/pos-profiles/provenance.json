@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-26T08:45:52.904156+00:00",
+  "scope": "New descriptive POS distributions from unchanged saved LORO scores; not a new probability fit or replication of paper juncture medians. Revision 2: author-directed aggregation aliases DAT→CP, TOP→ISP and Japanese POS labels; no edits to fixed annotations.",
+  "inputs_sha256": {
+    "2026-11-26_loro_pos_profiles/DESIGN_v2.json": "49cd2b5dd49a0098d43172bf7e033def25914de763a703d1deb914c8305dfea7",
+    "data/releases/irabu-clean-20260908-v1/MANIFEST.json": "3fc20ceeba520e650579327b2ed8bace917557a5e3a19bfb0c98583495a40c4e",
+    "2026-09-08_corpus_repair/runs/main/2026-08-28_v4/v4_base.json": "07689f1ca523eee70fa45ebffa05b0725dbf77c37fd294adf3e625550232fd3a",
+    "2026-09-08_corpus_repair/runs/main/2026-08-28_v4/loro_surprisal.json": "a069fc22d3a219905f2f8ff698fbc1f4716fab3148fd7ff4da3d5484ca3968fd",
+    "data/releases/irabu-clean-20260908-v1/clean_tokens.json": "df138a40c23b4435fde84ba1c88096daf8795773d72e0ac9a00d920c0803bd9a",
+    "data/releases/irabu-clean-20260908-v1/model_sequence_positions.json": "3d53e2eb1fc51ff4b72807c9546ed7b9ad0dd92080b58f36a75d70562e2181ec",
+    "2026-09-16_clitic_only/policy.json": "4ac5e1664bc32ac40a3671d0f5bf898bea4bd14f9d36b48b635c3ba1951c3dd2",
+    "2026-09-07_unigram_root_check/analyze.py": "06706fef1b0e3521de46ca279d52935120f761b500ed92499897d48615a12acf",
+    "mmja_discourse/2026-03-27_tohoku/mmja_non_boundary_35examples.html": "73d53b4a058eeaf756b66d68170b3c84560f8471decd39f2a55e46be2914f2e6"
+  },
+  "source_sha256": {
+    "pipeline/pos_profile.py": "1d29aa17d63de4bfc37bbade51a8123991f432cb7ac4858e355f9ef844f101c9",
+    "pipeline/run.py": "6e3604cb10973d00f3dc6b112d6a3fd3decf3ea719c5dd4d2de244d9ab8cbaa7",
+    "pipeline/common.py": "427296482d95961521b2ea5a43ab4942e94d0b0e0eb1ca15f00bfe9f7f1330ca",
+    "pipeline/release.py": "b6a995ef0593aba4548ff030a5e0b831d960f7f31c036ea305e306c9cf2999b4"
+  },
+  "environment": {
+    "python": "3.11.7",
+    "numpy": "1.26.4"
+  },
+  "validation": {
+    "all_positions_joined_to_fixed_release": 9835,
+    "unique_original_positions": 9835,
+    "all_scores_finite_and_nonnegative": true,
+    "pos_counts_partition_full_input": true
+  }
+}
